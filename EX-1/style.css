@@ -1,0 +1,33 @@
+/* Styling only */
+ body {
+  margin: 0;
+}
+
+ .wrapper {
+  background-color: #333333;
+  color: #444;
+  padding: 20px;
+  display: grid;
+  gap : 20px;  
+  height: 90vh;
+}
+
+.item {
+  background-color: #3092d7;
+  color: #fff;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  font-size: 3em;
+} 
+
+
+
+/* Layouting only  (your work)*/
+
+.a { background: #ff7961; grid-column: 1 / span 3; grid-row: 1 / span 1; }
+.b { background: #ff6090; grid-column: 1 / span 1; grid-row: 2 / span 2; }
+.c { background: #ba68c8; grid-column: 2 / span 1; grid-row: 2 / span 1; }
+.d { background: #5c6bc0; grid-column: 3 / span 1; grid-row: 2 / span 1; }
+.e { background: #2196f3; grid-column: 2 / span 2; grid-row: 3 / span 1; }
+.f { background: #26a69a; grid-column: 1 / span 3; grid-row: 4 / span 1; }
+ 
